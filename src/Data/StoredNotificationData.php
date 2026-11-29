@@ -6,6 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Notifications\DatabaseNotification;
 use Rushing\DataFilters\Attributes\Sortable;
 use Schemastud\DataSchemas\Attributes\Description;
+use Schemastud\DataSchemas\Attributes\Title;
 use Schemastud\Frame\Attributes\Column;
 use Schemastud\Frame\Attributes\NotInList;
 use Spatie\LaravelData\Data;
@@ -62,7 +63,7 @@ use Splicewire\Beam\Particle\Attributes\ParticleResource;
     publicRead: null,
     summaryProvider: StoredNotificationSummaryProvider::class,
 )]
-#[TypeScript]
+#[TypeScript, Title('Notification')]
 class StoredNotificationData extends Data
 {
     public function __construct(
